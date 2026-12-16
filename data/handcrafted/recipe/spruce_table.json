@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:spruce_planks",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "###",
+    "/ /"
+  ],
+  "result": {
+    "id": "handcrafted:spruce_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

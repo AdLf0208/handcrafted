@@ -1,0 +1,13 @@
+id = "handcrafted"
+name = "Handcrafted"
+version = "0.1.0"
+description = """Furniture across wood types (slice 1: the table family in all eleven woods, with its shaped plank-and-stick recipes). Assets are regenerated procedurally; the upstream textures, models and lang are All Rights Reserved under the Terrarium Licence."""
+authors = ["terrarium-earth (upstream)"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

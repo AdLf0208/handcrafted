@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "###",
+    "/ /"
+  ],
+  "result": {
+    "id": "handcrafted:cherry_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

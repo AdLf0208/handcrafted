@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:oak_planks",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "###",
+    "/ /"
+  ],
+  "result": {
+    "id": "handcrafted:oak_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}
