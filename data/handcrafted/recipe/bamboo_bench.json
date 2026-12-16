@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:bamboo_planks",
+    "-": "minecraft:bamboo_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:bamboo_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

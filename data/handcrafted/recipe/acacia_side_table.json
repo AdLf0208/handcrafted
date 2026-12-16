@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:acacia_planks",
+    "-": "minecraft:acacia_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:acacia_side_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

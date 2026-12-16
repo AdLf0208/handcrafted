@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:dark_oak_planks",
+    "@": "minecraft:calcite",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "@@@",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:dark_oak_counter",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

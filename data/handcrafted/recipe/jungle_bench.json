@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:jungle_planks",
+    "-": "minecraft:jungle_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:jungle_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

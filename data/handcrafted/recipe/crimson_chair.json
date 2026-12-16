@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:crimson_planks",
+    "-": "minecraft:crimson_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:crimson_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

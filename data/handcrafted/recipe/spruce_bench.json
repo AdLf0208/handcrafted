@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:spruce_planks",
+    "-": "minecraft:spruce_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:spruce_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

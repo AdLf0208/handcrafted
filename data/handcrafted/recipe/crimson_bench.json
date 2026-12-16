@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:crimson_planks",
+    "-": "minecraft:crimson_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:crimson_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

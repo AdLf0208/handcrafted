@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:acacia_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:acacia_cupboard",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

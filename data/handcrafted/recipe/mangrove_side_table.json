@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:mangrove_planks",
+    "-": "minecraft:mangrove_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:mangrove_side_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

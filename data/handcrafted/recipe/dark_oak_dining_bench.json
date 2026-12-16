@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:dark_oak_planks",
+    "-": "minecraft:dark_oak_slab"
+  },
+  "pattern": [
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:dark_oak_dining_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

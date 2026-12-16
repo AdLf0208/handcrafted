@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:spruce_planks",
+    "-": "minecraft:spruce_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:spruce_side_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

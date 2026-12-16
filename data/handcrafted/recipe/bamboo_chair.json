@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:bamboo_planks",
+    "-": "minecraft:bamboo_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:bamboo_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

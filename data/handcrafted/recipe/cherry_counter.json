@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "@": "minecraft:calcite",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "@@@",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:cherry_counter",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

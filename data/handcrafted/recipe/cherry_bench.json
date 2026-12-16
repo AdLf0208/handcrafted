@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "-": "minecraft:cherry_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:cherry_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

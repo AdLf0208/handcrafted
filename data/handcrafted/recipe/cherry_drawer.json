@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "-": "minecraft:cherry_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "#/#",
+    "---",
+    "---"
+  ],
+  "result": {
+    "id": "handcrafted:cherry_drawer",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

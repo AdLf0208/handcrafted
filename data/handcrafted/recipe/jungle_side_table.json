@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:jungle_planks",
+    "-": "minecraft:jungle_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:jungle_side_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:birch_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:birch_nightstand",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,7 +1,8 @@
 [package]
 name = "handcrafted"
-version = "0.1.0"
+version = "0.1.6"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
 # The pinned SDK's API crate, fetched into .horizon/sdk/ by any `cargo horizon-mod` command (the

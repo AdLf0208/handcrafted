@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "made_for": "7ec3f5b46c2cd06bff377e8080bffef3e7edff19",
+  "entries": [
+    {
+      "id": "capability:registries",
+      "hash": "2d511d9adee14cb3f84921d93b664c15"
+    },
+    {
+      "id": "macro:horizon_mod",
+      "hash": "dd5820eaf44c3c9cddcad4d85933fca4"
+    },
+    {
+      "id": "trait:Hooks",
+      "hash": "fb4e789435e197f585d6ad8af6888d00"
+    }
+  ]
+}

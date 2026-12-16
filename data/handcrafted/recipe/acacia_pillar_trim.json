@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:acacia_planks"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:acacia_pillar_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

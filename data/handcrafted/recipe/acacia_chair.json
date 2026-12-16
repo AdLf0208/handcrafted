@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:acacia_planks",
+    "-": "minecraft:acacia_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:acacia_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

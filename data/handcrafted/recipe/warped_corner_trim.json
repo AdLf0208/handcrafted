@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:warped_planks"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:warped_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:jungle_planks",
+    "-": "minecraft:jungle_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:jungle_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

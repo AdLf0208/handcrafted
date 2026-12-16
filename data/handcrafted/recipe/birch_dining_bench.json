@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:birch_planks",
+    "-": "minecraft:birch_slab"
+  },
+  "pattern": [
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:birch_dining_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:jungle_planks",
+    "@": "minecraft:calcite",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "@@@",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:jungle_counter",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

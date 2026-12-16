@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:bamboo_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:bamboo_cupboard",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

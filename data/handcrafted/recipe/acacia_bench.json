@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:acacia_planks",
+    "-": "minecraft:acacia_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:acacia_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:warped_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:warped_nightstand",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

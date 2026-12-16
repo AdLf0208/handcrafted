@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:jungle_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:jungle_cupboard",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

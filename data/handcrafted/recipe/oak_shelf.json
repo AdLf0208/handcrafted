@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:oak_planks",
+    "-": "minecraft:oak_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "---"
+  ],
+  "result": {
+    "id": "handcrafted:oak_shelf",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:dark_oak_planks",
+    "-": "minecraft:dark_oak_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:dark_oak_side_table",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

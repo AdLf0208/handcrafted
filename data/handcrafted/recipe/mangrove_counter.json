@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:mangrove_planks",
+    "@": "minecraft:calcite",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "@@@",
+    "#/#"
+  ],
+  "result": {
+    "id": "handcrafted:mangrove_counter",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

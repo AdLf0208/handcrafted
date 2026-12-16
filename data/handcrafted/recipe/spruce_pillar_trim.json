@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:spruce_planks"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:spruce_pillar_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

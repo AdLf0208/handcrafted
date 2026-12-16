@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:dark_oak_planks"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:dark_oak_pillar_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

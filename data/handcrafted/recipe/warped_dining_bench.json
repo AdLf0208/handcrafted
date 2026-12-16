@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:warped_planks",
+    "-": "minecraft:warped_slab"
+  },
+  "pattern": [
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:warped_dining_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

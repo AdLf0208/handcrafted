@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:crimson_planks",
+    "-": "minecraft:crimson_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "---",
+    "#/#",
+    "---"
+  ],
+  "result": {
+    "id": "handcrafted:crimson_shelf",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

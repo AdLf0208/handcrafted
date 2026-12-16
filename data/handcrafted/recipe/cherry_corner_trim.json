@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:cherry_planks"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:cherry_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:dark_oak_planks",
+    "-": "minecraft:dark_oak_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:dark_oak_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

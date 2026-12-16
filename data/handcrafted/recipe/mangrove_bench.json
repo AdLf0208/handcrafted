@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:mangrove_planks",
+    "-": "minecraft:mangrove_slab"
+  },
+  "pattern": [
+    "###",
+    "---",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:mangrove_bench",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

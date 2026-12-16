@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:warped_planks",
+    "-": "minecraft:warped_slab",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "- ",
+    "##",
+    "//"
+  ],
+  "result": {
+    "id": "handcrafted:warped_chair",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

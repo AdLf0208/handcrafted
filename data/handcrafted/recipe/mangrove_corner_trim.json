@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:mangrove_planks"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:mangrove_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

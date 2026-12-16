@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": "minecraft:bamboo_planks",
+    "-": "minecraft:bamboo_slab",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "#/#",
+    "---",
+    "---"
+  ],
+  "result": {
+    "id": "handcrafted:bamboo_drawer",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:spruce_planks",
+    "/": "#handcrafted:chests"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:spruce_cupboard",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}
