@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "minecraft:gold_block",
+    "handcrafted:terracotta_medium_pot"
+  ],
+  "result": {
+    "id": "handcrafted:golden_medium_pot",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless"
+}

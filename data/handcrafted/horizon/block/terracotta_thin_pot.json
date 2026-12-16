@@ -1,0 +1,28 @@
+{
+  "template": "minecraft:terracotta",
+  "item": true,
+  "shapes": {
+    "default": [
+      [
+        4,
+        0,
+        4,
+        12,
+        14,
+        12
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        4,
+        0,
+        4,
+        12,
+        14,
+        12
+      ]
+    ]
+  }
+}

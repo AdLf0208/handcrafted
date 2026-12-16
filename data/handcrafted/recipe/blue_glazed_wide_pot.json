@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "minecraft:blue_glazed_terracotta",
+    "handcrafted:terracotta_wide_pot"
+  ],
+  "result": {
+    "id": "handcrafted:blue_glazed_wide_pot",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless"
+}

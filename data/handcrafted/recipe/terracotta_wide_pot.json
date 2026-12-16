@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:terracotta"
+  },
+  "pattern": [
+    "# #",
+    "# #",
+    " # "
+  ],
+  "result": {
+    "id": "handcrafted:terracotta_wide_pot",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

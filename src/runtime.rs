@@ -1,7 +1,8 @@
 //! Pure furniture rules for Handcrafted (table slice 1, chair slice 2,
 //! bench slice 3, dining-bench slice 4, corner-trim slice 5, pillar-trim
 //! slice 6, desk slice 7, side-table slice 8, nightstand slice 9, shelf
-//! slice 10, drawer slice 11, counter slice 12, cupboard slice 13).
+//! slice 10, drawer slice 11, counter slice 12, cupboard slice 13, pot
+//! slice 14).
 //!
 //! Upstream (jar `handcrafted-neoforge-1.21.1-4.0.3`, `data/handcrafted/recipe/<wood>_table.json`,
 //! `<wood>_chair.json`, `<wood>_bench.json`, `<wood>_dining_bench.json` and
@@ -236,6 +237,74 @@ pub fn cupboard_id(wood: &str) -> Result<String, WoodError> {
     Ok(format!("handcrafted:{wood}_cupboard"))
 }
 
+/// Pot sizes upstream ships (jar blockstates: one variant each).
+pub const POT_SIZES: &[&str] = &["thin", "medium", "wide", "thick"];
+
+/// Pot finishes upstream ships: the terracotta base plus three upgrades.
+pub const POT_MATERIALS: &[&str] = &["terracotta", "white_glazed", "blue_glazed", "golden"];
+
+/// The base pot material (`#` in the shaped patterns).
+pub const POT_BASE_MATERIAL: &str = "minecraft:terracotta";
+
+/// Terracotta pots yielded by one shaped craft (upstream `result.count`).
+pub const POT_BASE_COUNT: u32 = 3;
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum PotError {
+    UnknownMaterial(String),
+    UnknownSize(String),
+}
+
+impl std::fmt::Display for PotError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            PotError::UnknownMaterial(m) => write!(f, "unknown pot material '{m}'"),
+            PotError::UnknownSize(s) => write!(f, "unknown pot size '{s}'"),
+        }
+    }
+}
+
+impl std::error::Error for PotError {}
+
+fn check_pot(material: &str, size: &str) -> Result<(), PotError> {
+    if !POT_MATERIALS.contains(&material) {
+        return Err(PotError::UnknownMaterial(material.to_string()));
+    }
+    if !POT_SIZES.contains(&size) {
+        return Err(PotError::UnknownSize(size.to_string()));
+    }
+    Ok(())
+}
+
+/// Registry id of a pot, e.g. `handcrafted:blue_glazed_medium_pot`.
+pub fn pot_id(material: &str, size: &str) -> Result<String, PotError> {
+    check_pot(material, size)?;
+    Ok(format!("handcrafted:{material}_{size}_pot"))
+}
+
+/// The terracotta shaped pattern rows, top to bottom (`#` terracotta).
+pub fn pot_base_pattern(size: &str) -> Result<&'static [&'static str], PotError> {
+    check_pot("terracotta", size)?;
+    Ok(match size {
+        "thin" => &["##", "##"],
+        "medium" => &["##", "##", "##"],
+        "wide" => &["# #", "# #", " # "],
+        _ => &["# #", "# #", "###"],
+    })
+}
+
+/// The finish item a pot upgrades from the matching terracotta pot, or
+/// `None` for terracotta itself (upstream shapeless recipes).
+pub fn pot_upgrade_material(material: &str) -> Result<Option<&'static str>, PotError> {
+    check_pot(material, "thin")?;
+    Ok(match material {
+        "terracotta" => None,
+        "white_glazed" => Some("minecraft:white_glazed_terracotta"),
+        "blue_glazed" => Some("minecraft:blue_glazed_terracotta"),
+        _ => Some("minecraft:gold_block"),
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -449,6 +518,55 @@ mod tests {
         assert_eq!(nightstand_id("oak").unwrap(), "handcrafted:oak_nightstand");
         assert_eq!(NIGHTSTAND_PATTERN, ["###", "#/#"]);
         assert_eq!(NIGHTSTAND_COUNT, 2);
+    }
+
+    #[test]
+    fn sixteen_pots_across_four_materials_and_four_sizes() {
+        assert_eq!(
+            POT_MATERIALS,
+            &["terracotta", "white_glazed", "blue_glazed", "golden"][..]
+        );
+        assert_eq!(POT_SIZES, &["thin", "medium", "wide", "thick"][..]);
+        for m in POT_MATERIALS {
+            for s in POT_SIZES {
+                assert_eq!(pot_id(m, s).unwrap(), format!("handcrafted:{m}_{s}_pot"));
+            }
+        }
+        assert!(pot_id("unobtanium", "thin").is_err());
+        assert!(pot_id("terracotta", "huge").is_err());
+    }
+
+    #[test]
+    fn terracotta_pot_recipes_are_three_from_the_jar_patterns() {
+        assert_eq!(POT_BASE_MATERIAL, "minecraft:terracotta");
+        assert_eq!(POT_BASE_COUNT, 3);
+        assert_eq!(pot_base_pattern("thin").unwrap(), &["##", "##"][..]);
+        assert_eq!(pot_base_pattern("medium").unwrap(), &["##", "##", "##"][..]);
+        assert_eq!(
+            pot_base_pattern("wide").unwrap(),
+            &["# #", "# #", " # "][..]
+        );
+        assert_eq!(
+            pot_base_pattern("thick").unwrap(),
+            &["# #", "# #", "###"][..]
+        );
+    }
+
+    #[test]
+    fn every_non_terracotta_pot_upgrades_from_one_terracotta_pot() {
+        assert_eq!(pot_upgrade_material("terracotta").unwrap(), None);
+        assert_eq!(
+            pot_upgrade_material("white_glazed").unwrap(),
+            Some("minecraft:white_glazed_terracotta")
+        );
+        assert_eq!(
+            pot_upgrade_material("blue_glazed").unwrap(),
+            Some("minecraft:blue_glazed_terracotta")
+        );
+        assert_eq!(
+            pot_upgrade_material("golden").unwrap(),
+            Some("minecraft:gold_block")
+        );
     }
 
     #[test]

@@ -16,7 +16,9 @@ Terrarium Earth: wooden furniture for every wood type. ATM10 ships
 
 Thirteen furniture families in all eleven woods (acacia, bamboo, birch, cherry,
 crimson, dark_oak, jungle, mangrove, oak, spruce, warped), each with its
-shaped crafting recipe, block declaration, loot table and generated assets:
+shaped crafting recipe, block declaration, loot table and generated assets,
+plus the pot family (16 pots: terracotta, white glazed, blue glazed and golden,
+each in thin/medium/wide/thick):
 
 | family | recipe | yield |
 |---|---|---|
@@ -33,6 +35,8 @@ shaped crafting recipe, block declaration, loot table and generated assets:
 | drawer | `#/#` / `---` / `---` (planks, slabs, chest tag) | 2 |
 | counter | `@@@` / `#/#` (calcite, planks, chest tag) | 3 |
 | cupboard | `###` / `#/#` / `###` (planks, chest tag) | 3 |
+| pot (terracotta base) | `##`/`##`, `##`/`##`/`##`, `# #`/`# #`/` # `, `# #`/`# #`/`###` (terracotta) | 3 |
+| pot (finishes) | shapeless: glazed terracotta or gold block + the matching terracotta pot | 1 |
 
 The `handcrafted:chests` item tag is shipped as the jar defines it
 (`minecraft:chest` plus an optional `#c:chests`).
@@ -44,7 +48,7 @@ The `handcrafted:chests` item tag is shipped as the jar defines it
   state on its wood's planks template.
 - Container behaviour (menus/screens) for the storage-shaped pieces; the
   port ships the blocks and their recipes only.
-- The remaining families (trophies, cushions, crockery, pots, stone trims).
+- The remaining families (trophies, cushions, crockery, stone trims).
 
 ## Installing
 
