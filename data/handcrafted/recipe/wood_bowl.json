@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "#minecraft:wooden_slabs",
+    "/": "#minecraft:planks"
+  },
+  "pattern": [
+    "# #",
+    " # "
+  ],
+  "result": {
+    "id": "handcrafted:wood_bowl",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

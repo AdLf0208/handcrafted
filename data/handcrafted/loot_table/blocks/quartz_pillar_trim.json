@@ -1,0 +1,16 @@
+{
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "handcrafted:quartz_pillar_trim",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

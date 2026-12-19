@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "pieces=1": {
+      "model": "handcrafted:block/wood_cup"
+    },
+    "pieces=2": {
+      "model": "handcrafted:block/wood_cup_double"
+    },
+    "pieces=3": {
+      "model": "handcrafted:block/wood_cup_triple"
+    },
+    "pieces=4": {
+      "model": "handcrafted:block/wood_cup_quadruple"
+    },
+    "pieces=5": {
+      "model": "handcrafted:block/wood_cup_quintuple"
+    },
+    "pieces=6": {
+      "model": "handcrafted:block/wood_cup_sextuple"
+    }
+  }
+}

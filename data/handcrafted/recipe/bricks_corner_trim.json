@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:bricks"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:bricks_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

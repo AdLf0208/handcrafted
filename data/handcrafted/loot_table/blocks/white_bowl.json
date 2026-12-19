@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "type": "minecraft:block_state_property",
+                  "block": "handcrafted:white_bowl",
+                  "properties": {
+                    "pieces": "2"
+                  }
+                }
+              ],
+              "count": 2.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "type": "minecraft:block_state_property",
+                  "block": "handcrafted:white_bowl",
+                  "properties": {
+                    "pieces": "3"
+                  }
+                }
+              ],
+              "count": 3.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "type": "minecraft:block_state_property",
+                  "block": "handcrafted:white_bowl",
+                  "properties": {
+                    "pieces": "4"
+                  }
+                }
+              ],
+              "count": 4.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "type": "minecraft:block_state_property",
+                  "block": "handcrafted:white_bowl",
+                  "properties": {
+                    "pieces": "5"
+                  }
+                }
+              ],
+              "count": 5.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "type": "minecraft:block_state_property",
+                  "block": "handcrafted:white_bowl",
+                  "properties": {
+                    "pieces": "6"
+                  }
+                }
+              ],
+              "count": 6.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "handcrafted:white_bowl"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "handcrafted:blocks/white_bowl"
+}

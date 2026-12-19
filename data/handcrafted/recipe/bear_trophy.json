@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:cod"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:bear_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "pieces=1": {
+      "model": "handcrafted:block/blue_bowl"
+    },
+    "pieces=2": {
+      "model": "handcrafted:block/blue_bowl_double"
+    },
+    "pieces=3": {
+      "model": "handcrafted:block/blue_bowl_triple"
+    },
+    "pieces=4": {
+      "model": "handcrafted:block/blue_bowl_quadruple"
+    },
+    "pieces=5": {
+      "model": "handcrafted:block/blue_bowl_quintuple"
+    },
+    "pieces=6": {
+      "model": "handcrafted:block/blue_bowl_sextuple"
+    }
+  }
+}

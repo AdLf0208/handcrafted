@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:stone",
+    "/": "minecraft:skeleton_skull"
+  },
+  "pattern": [
+    " # ",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:skeleton_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

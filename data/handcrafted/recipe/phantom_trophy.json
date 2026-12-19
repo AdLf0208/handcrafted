@@ -1,0 +1,16 @@
+{
+  "key": {
+    "@": "minecraft:iron_chain",
+    "/": "#minecraft:planks",
+    "#": "minecraft:phantom_membrane"
+  },
+  "pattern": [
+    "@@@",
+    "/#/"
+  ],
+  "result": {
+    "id": "handcrafted:phantom_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}
