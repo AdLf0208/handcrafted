@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/oak_desk"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/oak_desk"
     }
   }

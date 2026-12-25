@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "minecraft:stone",
+    "/": "minecraft:iron_axe"
+  },
+  "pattern": [
+    " # ",
+    "#/#",
+    "# #"
+  ],
+  "result": {
+    "id": "handcrafted:vindicator_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

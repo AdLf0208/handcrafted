@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:deepslate"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:deepslate_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:diorite"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:diorite_pillar_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

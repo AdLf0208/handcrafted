@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/crimson_drawer"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/crimson_drawer"
     }
   }

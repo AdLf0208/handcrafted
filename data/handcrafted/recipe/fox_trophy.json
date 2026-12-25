@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:sweet_berries"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:fox_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

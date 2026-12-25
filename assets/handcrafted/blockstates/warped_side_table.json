@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/warped_side_table"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/warped_side_table"
     }
   }

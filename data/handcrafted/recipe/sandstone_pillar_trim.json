@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:sandstone"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:sandstone_pillar_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

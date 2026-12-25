@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:pufferfish"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:pufferfish_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

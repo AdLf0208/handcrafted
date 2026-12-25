@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/bamboo_counter"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/bamboo_counter"
     }
   }

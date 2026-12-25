@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "minecraft:yellow_dye",
+    "handcrafted:terracotta_crockery_combo"
+  ],
+  "result": {
+    "id": "handcrafted:yellow_crockery_combo",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless"
+}

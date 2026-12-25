@@ -1,0 +1,28 @@
+{
+  "template": "minecraft:oak_planks",
+  "item": true,
+  "shapes": {
+    "default": [
+      [
+        0,
+        0.125,
+        0,
+        1,
+        0.875,
+        0.4375
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        0,
+        0.125,
+        0,
+        1,
+        0.875,
+        0.4375
+      ]
+    ]
+  }
+}

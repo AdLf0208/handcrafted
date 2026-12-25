@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "handcrafted:wood_cup",
+    "handcrafted:wood_plate"
+  ],
+  "result": {
+    "id": "handcrafted:wood_crockery_combo",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless"
+}
