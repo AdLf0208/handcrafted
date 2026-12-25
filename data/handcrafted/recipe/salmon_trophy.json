@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:salmon"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:salmon_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

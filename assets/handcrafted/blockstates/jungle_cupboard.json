@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/jungle_cupboard"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/jungle_cupboard"
     }
   }

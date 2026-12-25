@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:saddle"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:skeleton_horse_trophy",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped"
+}

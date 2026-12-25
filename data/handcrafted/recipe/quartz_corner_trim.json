@@ -1,0 +1,15 @@
+{
+  "key": {
+    "#": "minecraft:quartz_block"
+  },
+  "pattern": [
+    "#  ",
+    "#  ",
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:quartz_corner_trim",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped"
+}

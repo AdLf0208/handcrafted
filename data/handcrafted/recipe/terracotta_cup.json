@@ -1,0 +1,14 @@
+{
+  "key": {
+    "#": "minecraft:terracotta"
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "handcrafted:terracotta_cup",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

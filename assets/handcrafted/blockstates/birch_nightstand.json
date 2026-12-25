@@ -1,6 +1,39 @@
 {
   "variants": {
-    "": {
+    "facing=down,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=down,open=true": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=up,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=up,open=true": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=north,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=north,open=true": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=south,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=south,open=true": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=west,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=west,open=true": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=east,open=false": {
+      "model": "handcrafted:block/birch_nightstand"
+    },
+    "facing=east,open=true": {
       "model": "handcrafted:block/birch_nightstand"
     }
   }

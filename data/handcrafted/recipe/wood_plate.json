@@ -1,0 +1,13 @@
+{
+  "key": {
+    "#": "#minecraft:wooden_slabs"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "handcrafted:wood_plate",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped"
+}

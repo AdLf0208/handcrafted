@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "pieces=1": {
+      "model": "handcrafted:block/terracotta_plate"
+    },
+    "pieces=2": {
+      "model": "handcrafted:block/terracotta_plate_double"
+    },
+    "pieces=3": {
+      "model": "handcrafted:block/terracotta_plate_triple"
+    },
+    "pieces=4": {
+      "model": "handcrafted:block/terracotta_plate_quadruple"
+    },
+    "pieces=5": {
+      "model": "handcrafted:block/terracotta_plate_quintuple"
+    },
+    "pieces=6": {
+      "model": "handcrafted:block/terracotta_plate_sextuple"
+    }
+  }
+}
